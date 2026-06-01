@@ -17,6 +17,23 @@
 /plugin marketplace update shems-plugins
 ```
 
+### Ручная установка без маркетплейса
+
+Если не хочешь подключать весь каталог — склонируй репо и скопируй
+нужный скилл в `~/.claude/skills/`:
+
+```bash
+git clone https://github.com/pavelrakhmanov/shems-plugins
+cp -r shems-plugins/plugins/firecrawl-scraper/skills/firecrawl-scraper ~/.claude/skills/
+```
+
+Для конкретного проекта вместо домашней директории — `.claude/skills/`
+в корне проекта.
+
+Claude Code подхватит скилл при следующем запуске. Манифест плагина
+(`plugin.json`) при этом не используется — ставится только сам скилл.
+Обновления — вручную через `git pull` и повторный `cp`.
+
 ## Плагины
 
 | Плагин | Назначение | Версия |
