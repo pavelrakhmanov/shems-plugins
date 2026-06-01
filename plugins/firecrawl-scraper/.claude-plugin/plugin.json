@@ -1,0 +1,9 @@
+{
+  "name": "firecrawl-scraper",
+  "description": "Скрапинг через Firecrawl API v2 — scrape/crawl/map/extract",
+  "version": "0.1.0",
+  "author": {
+    "name": "Shems"
+  },
+  "keywords": ["scraping", "firecrawl", "crawl", "extract", "markdown"]
+}

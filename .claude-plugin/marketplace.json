@@ -1,0 +1,24 @@
+{
+  "name": "shems-plugins",
+  "description": "Personal marketplace by Shems — web scraping, SEO, content tools.",
+  "owner": {
+    "name": "Shems",
+    "email": "digital.kusto@gmail.com"
+  },
+  "metadata": {
+    "pluginRoot": "./plugins"
+  },
+  "plugins": [
+    {
+      "name": "firecrawl-scraper",
+      "source": "./firecrawl-scraper",
+      "description": "Скрапинг через Firecrawl API v2 — scrape/crawl/map/extract. Чистый markdown, JS-рендеринг, structured extraction.",
+      "version": "0.1.0",
+      "author": {
+        "name": "Shems"
+      },
+      "keywords": ["scraping", "firecrawl", "crawl", "extract", "markdown"],
+      "category": "web-scraping"
+    }
+  ]
+}
